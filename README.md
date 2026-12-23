@@ -17,7 +17,7 @@ This is my first Data Analyst portfolio project. I used a synthetic dataset of 5
 - Visual comparison of departments
 
 ## Power BI Dashboard
-Power BI dashboard screenshot will be added here.
+![Power BI Employee Workforce & Salary Dashboard](powerbi_dashboard.png)
 
 The dashboard includes:
 - Employee count and salary KPI cards
