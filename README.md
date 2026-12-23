@@ -17,6 +17,8 @@ This is my first Data Analyst portfolio project. I used a synthetic dataset of 5
 - Visual comparison of departments
 
 ## Power BI Dashboard
+![Employee Workforce & Salary Analysis Dashboard](dashboard.png)
+
 The dashboard includes:
 - Employee count and salary KPI cards
 - Department-wise employee count chart
@@ -26,7 +28,7 @@ The dashboard includes:
 ## Project Files
 - `Employee_Company_Dataset_500.xlsx` – Synthetic practice dataset
 - `employee_analysis.py` – Python analysis script
-- `Employee_Workforce_Analysis.pbix` – Power BI report
+- `Employee_Workforce_Analysis.pbix.` – Power BI report
 
 ## Dataset Note
 All employee records are synthetic and created for learning and portfolio practice. They do not represent real people or a real company.
